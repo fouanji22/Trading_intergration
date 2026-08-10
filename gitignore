@@ -1,0 +1,16 @@
+# --- Secrets: never commit these ---
+.env
+tokens.json
+
+# --- Python ---
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+*.egg-info/
+
+# --- OS / editor cruft ---
+.DS_Store
+.idea/
+.vscode/
